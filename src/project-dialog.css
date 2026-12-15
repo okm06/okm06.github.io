@@ -20,3 +20,5 @@
 .project-case-steps dt{font-size:14px;font-weight:700;color:var(--lime);margin-bottom:10px}
 .project-case-steps dd{margin:0;font-size:15px;line-height:1.85;color:#c6cbbd;word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:760px){.project-case{padding:22px 20px}.project-case-heading h3{font-size:21px}.project-case-steps{grid-template-columns:1fr;gap:18px}.project-case-steps dt{margin-bottom:7px}}
+
+.detail-media-caption{margin:12px 0 0;font-size:14px;line-height:1.8;color:#b0bf9e;word-break:keep-all}

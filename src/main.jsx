@@ -347,7 +347,9 @@ const projects = [
     coverSubLabel: "CANVAS / LAYER EDITOR",
     coverCaption: "템플릿 홈 · 카드뉴스 편집기",
     coverTopline: "FROM A NOTE TO A STORY",
-    detailImage: "/images/cardit-home.jpg",
+    detailImage: "/video/cardit-demo.mp4",
+    detailPoster: "/images/cardit-demo-poster.jpg",
+    detailCaption: "15초 시연 · 요소 이동 → 실행 취소 → PNG 저장",
     detailGallery: [
       {
         src: "/images/cardit-editor.jpg",
@@ -877,7 +879,8 @@ function ProjectDialog({ project, onClose }) {
           <CarDetailSequence project={project} />
         ) : (
           <div className="dialog-preview">
-            <DetailMedia src={project.detailImage} label={`${project.ko} 작업 화면`} />
+            <DetailMedia src={project.detailImage} label={`${project.ko} 작업 화면`} poster={project.detailPoster} controls={project.id === "cardit"} />
+            {project.detailCaption && <p className="detail-media-caption">{project.detailCaption}</p>}
           </div>
         )}
         <div className="dialog-role">
@@ -1022,7 +1025,7 @@ function CarDetailSequence({ project }) {
     </div>
   );
 }
-function DetailMedia({ src, label, autoPlay = true, onEnded, poster }) {
+function DetailMedia({ src, label, autoPlay = true, onEnded, poster, controls = false }) {
   const video = useRef(null);
   useEffect(() => {
     if (!video.current) return;
@@ -1040,6 +1043,7 @@ function DetailMedia({ src, label, autoPlay = true, onEnded, poster }) {
       <video
         ref={video}
         className="detail-video"
+        controls={controls}
         src={src}
         autoPlay={autoPlay}
         muted
