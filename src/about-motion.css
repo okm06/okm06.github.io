@@ -1,0 +1,5 @@
+/* Keep the profile and process entrances; no connecting lines. */
+.about-dossier[data-about-motion]{will-change:transform,opacity}
+.about-open .workflow-step[data-about-motion] .workflow-symbol{transition:none}
+@media(max-width:760px){.about-open .workflow-strip h3{padding-right:0}}
+@media(prefers-reduced-motion:reduce){.about-dossier[data-about-motion]{will-change:auto}}

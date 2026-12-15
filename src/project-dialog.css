@@ -1,0 +1,22 @@
+/* The native dialog preserves focus trapping and background inertness during exit. */
+.project-dialog::backdrop{opacity:var(--dialog-backdrop-opacity,1)}
+.project-dialog[data-motion]{will-change:transform,opacity}
+.project-dialog .close-dialog:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.project-dialog{will-change:auto}}
+
+/* The header sits outside the scrolling body, so Close is always reachable. */
+.project-dialog[open]{display:flex;flex-direction:column}
+.project-dialog>.dialog-top{flex:0 0 auto;width:100%;margin:0;padding:18px 30px;background:var(--dark);position:relative;z-index:2;gap:16px}
+.project-dialog>.dialog-top .close-dialog{min-height:44px;min-width:70px;flex-shrink:0}
+.project-dialog>.dialog-inner{flex:1 1 auto;min-height:0;max-height:none;width:100%;overflow-y:auto;outline:none;scroll-padding-top:24px}
+@media(max-width:760px){.project-dialog>.dialog-top{padding:12px 20px}.project-dialog>.dialog-inner{padding-top:24px}}
+
+/* Compact, readable implementation examples for the selected projects. */
+.project-case{margin:32px 0;padding:26px;border:1px solid #cdff5940;border-radius:16px;background:linear-gradient(130deg,#cdff590b,transparent 65%)}
+.project-case-heading>.mono{font-size:12px;letter-spacing:.1em;color:var(--lime)}
+.project-case-heading h3{margin:10px 0 22px;font-size:23px;line-height:1.4;color:var(--paper,#eeefe7);word-break:keep-all}
+.project-case-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:0}
+.project-case-steps>div{min-width:0;border-top:1px solid #eeefe726;padding-top:16px}
+.project-case-steps dt{font-size:14px;font-weight:700;color:var(--lime);margin-bottom:10px}
+.project-case-steps dd{margin:0;font-size:15px;line-height:1.85;color:#c6cbbd;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:760px){.project-case{padding:22px 20px}.project-case-heading h3{font-size:21px}.project-case-steps{grid-template-columns:1fr;gap:18px}.project-case-steps dt{margin-bottom:7px}}

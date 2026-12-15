@@ -1,0 +1,18 @@
+/* GSAP owns content transitions; reserve room so the paper frame stays still. */
+.skills .sheet-content{animation:none}
+.skills .sheet-live{min-height:480px}
+.skills .toolbox-composition[data-tools-intro] .instrument-key{transition:none}
+@media(min-width:761px) and (max-width:1100px){.skills .sheet-live{min-height:560px}}
+@media(max-width:760px){.skills .sheet-live{min-height:580px}}
+@media(prefers-reduced-motion:reduce){.skills .sheet-content{animation:none}}
+
+/* A long label must not stretch the surrounding keycaps in its grid row. */
+@media(min-width:761px){.skills .instrument-grid{align-items:start}.skills .instrument-key{align-self:start}}
+@media(min-width:761px) and (max-width:1100px){
+.skills .instrument-face{padding:10px 6px;min-height:0;aspect-ratio:1}
+.skills .instrument-face>.skill-glyph{width:34px;height:34px;flex-shrink:0}
+.skills .instrument-face>.gsap-logo{width:54px;height:24px;margin-top:5px;margin-bottom:5px}
+.skills .instrument-face>b{display:flex;align-items:center;justify-content:center;width:100%;min-height:2.7em;margin-top:6px;font-size:12px;line-height:1.35;white-space:normal}
+.skills .instrument-face>.skill-level{margin-top:6px}.skills .instrument-face>.skill-level>i{width:6px;height:6px}
+.skills .instrument-index{left:8px;top:8px}
+}

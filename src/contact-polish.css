@@ -1,0 +1,31 @@
+/* Give the final action a clear focus without implying delivery. */
+.contact-compose .compose-intro h2{font-size:clamp(35px,3.6vw,53px);line-height:1.4;letter-spacing:-.06em;word-break:keep-all}
+.contact-compose .composer-window{transition:border-color .25s,box-shadow .25s,transform .3s}
+.contact-compose .composer-window:focus-within{border-color:#8fae69;box-shadow:0 0 0 3px #9dbc7020,3px 5px 0 #a9bc8c,7px 20px 35px #33472335}
+.contact-compose .composer-submit-row{padding-top:20px;margin-top:5px;border-top:1px solid #8a9c692d;gap:16px}
+.contact-compose .composer-send{position:relative;min-height:48px;padding:13px 19px 15px;border:1px solid #648335;background:linear-gradient(135deg,#d8ff94,#bbee69);color:#2a3d18;box-shadow:inset 0 1px 0 #f5ffe3,0 3px 0 #718c46,0 6px 16px #718c4625;transition:transform .18s,box-shadow .18s,background .18s}
+.contact-compose .composer-send>svg{transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+.contact-compose .composer-send:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 #f5ffe3,0 5px 0 #718c46,0 9px 20px #718c4630}
+.contact-compose .composer-send:hover>svg{transform:translate(2px,-2px) rotate(-5deg)}
+.contact-compose .composer-send:active{transform:translateY(2px);box-shadow:inset 0 1px 0 #f5ffe3,0 1px 0 #718c46,0 2px 6px #718c4620}
+.contact-compose .composer-send:focus-visible{outline:2px solid #49652a;outline-offset:5px}
+@media(max-width:760px){.contact-compose .compose-intro h2{font-size:35px}.contact-compose .composer-send{font-size:14px;min-height:48px}}
+@media(prefers-reduced-motion:reduce){.contact-compose .composer-window,.contact-compose .composer-send,.contact-compose .composer-send>svg{transition:none}.contact-compose .composer-window:focus-within,.contact-compose .composer-send:hover,.contact-compose .composer-send:hover>svg{transform:none}}
+
+.contact-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.contact-compose .composer-send:disabled{cursor:wait;opacity:.7;transform:none;box-shadow:0 2px 0 #718c46}.composer-field input:disabled,.composer-field textarea:disabled{opacity:.65}.composer-notice.is-success{border-color:#73995770;background:#e3eed7;color:#3b602b}.composer-notice.is-error{border-color:#b77e5960;background:#f4eadc}.composer-notice.is-error>b{color:#815237}
+
+/* A soft beacon for returning to the start. */
+.contact-compose .contact-top-link{min-height:44px;color:#57783b;transition:color .2s}
+.contact-compose .contact-top-link>span:first-child{position:relative;padding-bottom:4px}
+.contact-compose .contact-top-link>span:first-child::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(.25);transform-origin:right;opacity:.45;transition:transform .25s,opacity .25s}
+.contact-compose .top-key{position:relative;width:40px;height:40px;border-color:#a4bb83;background:linear-gradient(145deg,#f4f9e9,#e4edcf);color:#527530;box-shadow:inset 0 1px #fff,0 3px 0 #a7bb8d,0 4px 10px #64853417;transition:transform .22s,background .22s,box-shadow .22s}
+.contact-compose .top-key::before{content:"";position:absolute;inset:-4px;border:1px solid #719c42;border-radius:11px;opacity:0;pointer-events:none}
+.contact-compose .top-key>.arrow{transition:transform .22s}
+.contact-compose .contact-top-link:is(:hover,:focus-visible){color:#365a1e}
+.contact-compose .contact-top-link:is(:hover,:focus-visible)>span:first-child::after{transform:scaleX(1);opacity:.8}
+.contact-compose .contact-top-link:is(:hover,:focus-visible) .top-key{background:#d4f59c;transform:translateY(-3px);box-shadow:inset 0 1px #fff,0 5px 0 #a0b77e,0 7px 16px #64853422}
+.contact-compose .contact-top-link:is(:hover,:focus-visible) .top-key>.arrow{transform:translateY(-2px)}
+.contact-compose .contact-top-link:active .top-key{transform:translateY(1px);box-shadow:0 1px 0 #a0b77e}
+@media(prefers-reduced-motion:no-preference){.contact-compose .top-key::before{animation:backtop-beacon 4.8s ease-out infinite}}
+@keyframes backtop-beacon{0%,60%,100%{opacity:0;transform:scale(.96)}65%{opacity:.38;transform:scale(1)}85%{opacity:0;transform:scale(1.26)}}
+@media(prefers-reduced-motion:reduce){.contact-compose .contact-top-link,.contact-compose .top-key,.contact-compose .top-key>.arrow,.contact-compose .contact-top-link>span:first-child::after{transition:none}.contact-compose .contact-top-link:is(:hover,:focus-visible) .top-key,.contact-compose .contact-top-link:is(:hover,:focus-visible) .top-key>.arrow{transform:none}}

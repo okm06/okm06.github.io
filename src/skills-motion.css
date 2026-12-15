@@ -1,0 +1,30 @@
+/* Selected tools keep their tactile depth and share a lit icon with the note. */
+.skills .instrument-key{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s ease,background .22s ease}
+.skills .instrument-face{position:relative;transition:background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.skills .instrument-key.is-selected{transform:rotate(0deg) translateY(3px);background:#77943b;box-shadow:2px 3px 0 #415620,3px 8px 12px #0008,0 0 0 1px #c9f78d80,0 0 24px #bbef6926}
+.skills .instrument-key.is-selected .instrument-face{border-color:#edffc9;box-shadow:inset 2px 2px 2px #ffffffe0,inset -3px -4px 2px #7d9d4266,0 0 18px #bded6830}
+.skills .instrument-key.is-selected:hover{transform:rotate(0deg) translateY(1px)}
+.skills .instrument-key:active,.skills .instrument-key.is-selected:active{transform:rotate(0deg) translateY(6px);box-shadow:1px 1px 0 #354c19,2px 3px 7px #0007,0 0 20px #bbef6926}
+.skills .instrument-key:focus-visible{outline:2px solid #e5ffc0;outline-offset:7px}
+.skills .key-light{position:absolute;display:block;top:14px;right:14px;width:6px;height:6px;margin:0;border-radius:50%;background:#131b0c;box-shadow:inset 0 1px 2px #0008;transition:background .2s,box-shadow .2s}
+.skills .instrument-key.is-selected .key-light{background:#f3ffdf;box-shadow:0 0 0 3px #587d2735,0 0 10px #f1ffd9,0 0 19px #d8ff9c}
+.skills .sheet-identity{gap:20px}.skills .sheet-identity>div:first-child{min-width:0;flex:1}
+.skills .sheet-icon{position:relative;width:84px;height:84px;flex-shrink:0;border-radius:21px;border:1px solid #d6f5a561;background:linear-gradient(140deg,#5b7043,#354629);box-shadow:inset 1px 2px 1px #ecffce38,inset -2px -3px 1px #1c2b1966,3px 5px 0 #15200d,0 0 23px #b4db7715;transform:rotate(4deg)}
+.skills .sheet-icon .skill-glyph{width:53px;height:53px;color:#dcf8b6;filter:drop-shadow(0 0 5px #b4db7720)}
+.skills .sheet-icon .gsap-logo{width:65px;height:35px}
+.skills .sheet-header>.mono>i{border-radius:50%;transform:none;background:#729846;border-color:#729846;box-shadow:0 0 7px #8cbd5555}
+/* The existing keyed content restarts these short transitions on selection. */
+@media(prefers-reduced-motion:no-preference){
+.skills .sheet-content{animation:tool-content-in .24s ease-out both}
+.skills .sheet-content .sheet-icon{animation:tool-icon-in .38s cubic-bezier(.2,.85,.25,1) both}
+.skills .sheet-content .sheet-identity>div:first-child{animation:tool-copy-in .3s ease-out .025s both}
+.skills .sheet-content .sheet-statement{animation:tool-copy-in .3s ease-out .055s both}
+.skills .sheet-content .sheet-points>li{animation:tool-copy-in .3s ease-out both}
+.skills .sheet-content .sheet-points>li:nth-child(1){animation-delay:.08s}.skills .sheet-content .sheet-points>li:nth-child(2){animation-delay:.115s}.skills .sheet-content .sheet-points>li:nth-child(3){animation-delay:.15s}
+}
+@keyframes tool-content-in{from{opacity:.3}to{opacity:1}}
+@keyframes tool-copy-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes tool-icon-in{from{opacity:0;transform:translateY(7px) rotate(-7deg) scale(.93)}to{opacity:1;transform:translateY(0) rotate(4deg) scale(1)}}
+@media(max-width:1100px){.skills .sheet-identity{gap:14px}.skills .sheet-icon{width:64px;height:64px;border-radius:16px}.skills .sheet-icon .skill-glyph{width:41px;height:41px}.skills .sheet-icon .gsap-logo{width:49px;height:29px}}
+@media(max-width:760px){.skills .sheet-icon{width:58px;height:58px;border-radius:14px}.skills .sheet-icon .skill-glyph{width:37px;height:37px}.skills .sheet-icon .gsap-logo{width:45px;height:26px}.skills .key-light{top:11px;right:11px;width:5px;height:5px}}
+@media(prefers-reduced-motion:reduce){.skills .instrument-key,.skills .instrument-face,.skills .key-light{transition:none}.skills .sheet-content,.skills .sheet-content *{animation:none!important}.skills .sheet-icon{transform:none}}

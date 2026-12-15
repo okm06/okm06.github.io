@@ -1,0 +1,6 @@
+project_id = "okm-portfolio"
+
+# Public contact endpoint: handler validates the publishable key, origin and inputs.
+# Database access remains restricted to service_role.
+[functions.contact]
+verify_jwt = false

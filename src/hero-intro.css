@@ -1,0 +1,4 @@
+/* Entrance transforms end before the existing pointer and hover effects take over. */
+.hero[data-intro] .hero-art{pointer-events:none}
+.hero[data-intro] :is(.hero-code-browser,.identity-card,.note-card,.art-key){transition:none;will-change:transform,opacity}
+@media(prefers-reduced-motion:reduce){.hero[data-intro] .hero-art{pointer-events:auto}.hero[data-intro] :is(.hero-code-browser,.identity-card,.note-card,.art-key){will-change:auto}}
