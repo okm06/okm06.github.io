@@ -168,35 +168,29 @@ const projects = [
     coverSubImage: "/images/jworld-research.webp", // 오른쪽 아래 연구분야 화면
     detailImage: "/video/jworld-video.mp4", // 자세히 보기
     caseStudy: {
-      "title": "이미지 시퀀스로 표현한 회전 장면",
-      "steps": [
+      title: "이미지 시퀀스로 표현한 회전 장면",
+      steps: [
         [
           "구현 과제",
-          "정적인 이미지들을 스크롤에 반응하는 하나의 회전 장면으로 연결해야 했습니다."
+          "정적인 이미지들을 스크롤에 반응하는 하나의 회전 장면으로 연결해야 했습니다.",
         ],
         [
           "적용 방법",
-          "스크롤 위치에 맞는 이미지를 선택해 Canvas에 순서대로 그리는 방식을 적용했습니다."
+          "스크롤 위치에 맞는 이미지를 선택해 Canvas에 순서대로 그리는 방식을 적용했습니다.",
         ],
         [
           "구현 결과",
-          "스크롤에 따라 이미지가 전환되며, 물체가 입체적으로 회전하는 듯한 장면을 표현했습니다."
-        ]
-      ]
+          "스크롤에 따라 이미지가 전환되며, 물체가 입체적으로 회전하는 듯한 장면을 표현했습니다.",
+        ],
+      ],
     },
     details: [
-      [
-        "화면 구현",
-        "HTML·CSS로 기업 홈페이지 전체 화면과 섹션별 레이아웃을 구현했습니다."
-      ],
+      ["화면 구현", "HTML·CSS로 기업 홈페이지 전체 화면과 섹션별 레이아웃을 구현했습니다."],
       [
         "스크롤 인터랙션",
-        "JavaScript·GSAP·Canvas로 스크롤 위치에 따라 이미지가 바뀌는 장면을 구성했습니다."
+        "JavaScript·GSAP·Canvas로 스크롤 위치에 따라 이미지가 바뀌는 장면을 구성했습니다.",
       ],
-      [
-        "개발 협업",
-        "퍼블리싱과 인터랙션을 적용한 화면을 백엔드 개발자에게 전달했습니다."
-      ]
+      ["개발 협업", "퍼블리싱과 인터랙션을 적용한 화면을 백엔드 개발자에게 전달했습니다."],
     ],
     url: "http://3.34.165.36:8080/",
     link: "사이트 보기",
@@ -217,16 +211,16 @@ const projects = [
     details: [
       [
         "화면과 인터랙션",
-        "HTML·CSS로 전체 화면을 구현하고 JavaScript·GSAP으로 인터랙션을 적용했습니다."
+        "HTML·CSS로 전체 화면을 구현하고 JavaScript·GSAP으로 인터랙션을 적용했습니다.",
       ],
       [
         "서버 데이터 연결",
-        "기존 데이터를 사용하는 Thymeleaf 템플릿과 계정별 요소 노출 조건을 일부 수정했습니다."
+        "기존 데이터를 사용하는 Thymeleaf 템플릿과 계정별 요소 노출 조건을 일부 수정했습니다.",
       ],
       [
         "변경 요청 반영",
-        "게시판 추가·삭제 요청에 맞춰 화면을 확장하고 필요한 범위에서 Java 코드를 일부 수정했습니다."
-      ]
+        "게시판 추가·삭제 요청에 맞춰 화면을 확장하고 필요한 범위에서 Java 코드를 일부 수정했습니다.",
+      ],
     ],
     url: "https://teemogolf.com/",
     link: "사이트 보기",
@@ -242,14 +236,11 @@ const projects = [
     desc: "앱 내부의 웹뷰에서 사용하는 화면을 퍼블리싱한 프로젝트입니다. 전달받은 디자인을 바탕으로 전체 웹 화면의 구조와 스타일을 구현했습니다.",
     role: "웹뷰 기반 앱 전체 화면 퍼블리싱",
     details: [
-      [
-        "전체 화면 구현",
-        "HTML·CSS·JavaScript로 디자인에 맞는 웹 화면을 퍼블리싱했습니다."
-      ],
+      ["전체 화면 구현", "HTML·CSS·JavaScript로 디자인에 맞는 웹 화면을 퍼블리싱했습니다."],
       [
         "웹뷰 환경",
-        "앱 내부 웹뷰에 표시되는 UI를 담당했습니다. 네이티브 앱 기능 개발은 담당 범위에 포함되지 않습니다."
-      ]
+        "앱 내부 웹뷰에 표시되는 UI를 담당했습니다. 네이티브 앱 기능 개발은 담당 범위에 포함되지 않습니다.",
+      ],
     ],
     caveat:
       "담당 범위는 웹뷰 내 전체 화면 퍼블리싱입니다. 앱 화면은 승인된 사용자 계정으로 이용할 수 있습니다.",
@@ -276,16 +267,16 @@ const projects = [
     details: [
       [
         "고객 상담 접수",
-        "입력값 검증, 비동기 문의 접수, 중복 제출 방지와 접수 결과 안내를 구성했습니다."
+        "입력값 검증, 비동기 문의 접수, 중복 제출 방지와 접수 결과 안내를 구성했습니다.",
       ],
       [
         "관리자 문의 관리",
-        "문의 검색·상태별 필터·페이지 이동과 상담 상태·메모 관리 기능을 구현했습니다."
+        "문의 검색·상태별 필터·페이지 이동과 상담 상태·메모 관리 기능을 구현했습니다.",
       ],
       [
         "운영 화면 구성",
-        "차량 사례·FAQ·공개 문의 현황을 관리하고, 관리자 인증·접근 제어를 적용했습니다."
-      ]
+        "차량 사례·FAQ·공개 문의 현황을 관리하고, 관리자 인증·접근 제어를 적용했습니다.",
+      ],
     ],
     caveat:
       "2026년 12월 말~2027년 1월 초 오픈 예정입니다. 현재 로컬 MySQL 환경에서 운영 배포를 준비하고 있습니다.",
@@ -314,16 +305,16 @@ const projects = [
     details: [
       [
         "도구 탐색과 저장",
-        "검색·카테고리 필터·즐겨찾기를 구성하고, 브라우저 저장으로 테스트 진행과 일부 입력 조건을 복원합니다."
+        "검색·카테고리 필터·즐겨찾기를 구성하고, 브라우저 저장으로 테스트 진행과 일부 입력 조건을 복원합니다.",
       ],
       [
         "결과와 공유",
-        "입력에 따른 계산·유형 판정, 결과 PNG 저장과 링크·카카오톡 공유를 구현했습니다."
+        "입력에 따른 계산·유형 판정, 결과 PNG 저장과 링크·카카오톡 공유를 구현했습니다.",
       ],
       [
         "배포와 개선",
-        "Durable Objects 기반 방문 집계와 페이지별 검색 설명을 추가하고, 계산·테스트 로직을 자동 테스트로 확인했습니다."
-      ]
+        "Durable Objects 기반 방문 집계와 페이지별 검색 설명을 추가하고, 계산·테스트 로직을 자동 테스트로 확인했습니다.",
+      ],
     ],
     caveat:
       "AI와 함께 개발한 개인 프로젝트입니다. React·Next.js는 FIRE 계산기에 사용했고, 나머지 도구는 HTML·CSS·JavaScript로 구현했습니다.",
@@ -357,35 +348,35 @@ const projects = [
       },
     ],
     caseStudy: {
-      "title": "드래그 한 번을 하나의 편집 이력으로",
-      "steps": [
+      title: "드래그 한 번을 하나의 편집 이력으로",
+      steps: [
         [
           "구현 과제",
-          "드래그 중 화면은 계속 반응하면서, 실행 취소는 한 번의 편집 단위로 동작해야 했습니다."
+          "드래그 중 화면은 계속 반응하면서, 실행 취소는 한 번의 편집 단위로 동작해야 했습니다.",
         ],
         [
           "적용 방법",
-          "드래그 중에는 임시 위치로 미리보기를 갱신하고, 포인터를 놓을 때 변경을 확정했습니다. 문서의 이전·현재·다음 상태는 리듀서로 관리했습니다."
+          "드래그 중에는 임시 위치로 미리보기를 갱신하고, 포인터를 놓을 때 변경을 확정했습니다. 문서의 이전·현재·다음 상태는 리듀서로 관리했습니다.",
         ],
         [
           "구현 결과",
-          "요소를 이동하는 동안 위치를 확인하고, 이동을 마친 뒤에는 실행 취소·다시 실행으로 편집 전후를 오갈 수 있도록 구성했습니다."
-        ]
-      ]
+          "요소를 이동하는 동안 위치를 확인하고, 이동을 마친 뒤에는 실행 취소·다시 실행으로 편집 전후를 오갈 수 있도록 구성했습니다.",
+        ],
+      ],
     },
     details: [
       [
         "템플릿 탐색",
-        "검색·즐겨찾기·미리보기에서 작업을 시작하고, 카드 순서와 내용·디자인을 편집합니다."
+        "검색·즐겨찾기·미리보기에서 작업을 시작하고, 카드 순서와 내용·디자인을 편집합니다.",
       ],
       [
         "요소와 레이어 편집",
-        "텍스트·사진·도형의 이동·크기·회전, 그룹과 레이어 순서 변경을 구현했습니다."
+        "텍스트·사진·도형의 이동·크기·회전, 그룹과 레이어 순서 변경을 구현했습니다.",
       ],
       [
         "저장과 출력",
-        "IndexedDB 자동 저장과 PNG·ZIP 출력을 구성했습니다. 로컬 서버에서 AI 초안·게시글 생성도 지원합니다."
-      ]
+        "IndexedDB 자동 저장과 PNG·ZIP 출력을 구성했습니다. 로컬 서버에서 AI 초안·게시글 생성도 지원합니다.",
+      ],
     ],
     caveat:
       "AI와 함께 개발 중인 로컬 프로젝트입니다. 공개 배포 전이며, AI 생성과 계정 저장 기능은 로컬 서버에서 제공됩니다.",
@@ -878,10 +869,19 @@ function ProjectDialog({ project, onClose }) {
         ) : project.id === "car" ? (
           <CarDetailSequence project={project} />
         ) : (
-          <div className="dialog-preview">
-            <DetailMedia src={project.detailImage} label={`${project.ko} 작업 화면`} poster={project.detailPoster} controls={project.id === "cardit"} />
-            {project.detailCaption && <p className="detail-media-caption">{project.detailCaption}</p>}
-          </div>
+          <>
+            <div className="dialog-preview">
+              <DetailMedia
+                src={project.detailImage}
+                label={`${project.ko} 작업 화면`}
+                poster={project.detailPoster}
+                loop={project.id === "cardit"}
+              />
+            </div>
+            {project.detailCaption && (
+              <p className="detail-media-caption">{project.detailCaption}</p>
+            )}
+          </>
         )}
         <div className="dialog-role">
           <span>담당 범위</span>
@@ -1025,7 +1025,7 @@ function CarDetailSequence({ project }) {
     </div>
   );
 }
-function DetailMedia({ src, label, autoPlay = true, onEnded, poster, controls = false }) {
+function DetailMedia({ src, label, autoPlay = true, onEnded, poster, controls = false, loop = false }) {
   const video = useRef(null);
   useEffect(() => {
     if (!video.current) return;
@@ -1044,6 +1044,7 @@ function DetailMedia({ src, label, autoPlay = true, onEnded, poster, controls = 
         ref={video}
         className="detail-video"
         controls={controls}
+        loop={loop}
         src={src}
         autoPlay={autoPlay}
         muted
